@@ -32,7 +32,7 @@ class MusicCard extends React.Component {
 
     this.setState({ carregando: true });
 
-    await addSong( trackName, previewUrl, trackId );
+    await addSong(trackName, previewUrl, trackId);
     this.setState({
       isChecked: target.checked,
       carregando: false,
