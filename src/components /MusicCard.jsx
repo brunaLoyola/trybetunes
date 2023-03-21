@@ -28,11 +28,11 @@ class MusicCard extends React.Component {
   };
 
   checkFavorite = async ({ target }) => {
-    const { trackId } = this.props;
+    const { trackName, previewUrl, trackId } = this.props;
 
     this.setState({ carregando: true });
 
-    await addSong(trackId);
+    await addSong( trackName, previewUrl, trackId );
     this.setState({
       isChecked: target.checked,
       carregando: false,
